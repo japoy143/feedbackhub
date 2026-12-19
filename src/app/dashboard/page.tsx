@@ -8,7 +8,7 @@ import { buttonVariants } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { canCreateBoard, PLANS } from "@/lib/plans";
 import { CreateBoardForm } from "@/components/create-board.form";
-import { getBoardsForOwner } from "@/server/board";
+import { getBoardsForOwner } from "@/server/boards";
 import { requireUser } from "@/server/user";
 
 export const metadata: Metadata = {

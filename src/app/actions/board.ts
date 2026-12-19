@@ -15,7 +15,7 @@ import { canCreateBoard, PLANS } from "@/lib/plans";
 import { getFormValues, type FormState } from "@/lib/form-state";
 import { makeUniqueSlug } from "@/lib/utils";
 import { createBoardSchema } from "@/lib/validation";
-import { countBoardsForOwner } from "@/server/board";
+import { countBoardsForOwner } from "@/server/boards";
 import { requireUser } from "@/server/user";
 
 export async function createBoard(_prev: FormState, formData: FormData): Promise<FormState> {
